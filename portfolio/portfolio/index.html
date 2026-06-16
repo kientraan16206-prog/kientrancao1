@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Trang web cá nhân của Nguyễn Hoàng Kiên – Sinh viên Tài chính – Ngân hàng, Đại học Ngân hàng TP. HCM." />
+  <meta name="theme-color" content="#0B1426" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Nguyễn Hoàng Kiên – Tài chính & Ngân hàng" />
+  <meta property="og:description" content="Sinh viên xuất sắc, nghiên cứu NIM ngân hàng thương mại, nhà sáng lập startup." />
+  <meta property="og:type" content="website" />
+
+  <title>Nguyễn Hoàng Kiên · Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>" />
+</head>
+<body>
+
+  <!-- ── Ticker Tape ── -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+
+  <!-- ── Navigation ── -->
+  <nav id="main-nav" aria-label="Navigation chính">
+    <ul class="nav-links">
+      <li><a href="#hero">Trang chủ</a></li>
+      <li><a href="#about">Về tôi</a></li>
+      <li><a href="#achievements">Thành tích</a></li>
+      <li><a href="#projects">Dự án</a></li>
+      <li><a href="#skills">Kỹ năng</a></li>
+      <li><a href="#contact">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-eyebrow">Tài chính · Nghiên cứu · Khởi nghiệp</div>
+
+      <h1 class="hero-name" id="hero-name">Đang tải...</h1>
+      <p class="hero-title" id="hero-title"></p>
+      <p class="hero-bio" id="hero-bio"></p>
+
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">
+          ✉ Liên hệ ngay
+        </a>
+        <a href="#achievements" class="btn-outline">
+          Xem thành tích →
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num" id="stat-achievements">—</div>
+          <div class="stat-label">Thành tích & Giải thưởng</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" id="stat-projects">—</div>
+          <div class="stat-label">Dự án đang triển khai</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num"><span id="stat-research">—</span></div>
+          <div class="stat-label">Đề tài nghiên cứu khoa học</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Giới thiệu</div>
+        <h2 class="section-title">Về tôi</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p id="about-bio"></p>
+          <p>Tôi tin rằng sự am hiểu định lượng và tư duy kinh doanh thực tiễn có thể song hành — từ hồi quy bảng dữ liệu trong Stata đến việc xây dựng mô hình kinh doanh thực tế cho startup.</p>
+        </div>
+        <div class="about-meta" id="about-meta">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       ACHIEVEMENTS
+  ══════════════════════════════════════════ -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Thành tích</div>
+        <h2 class="section-title">Hoạt động & Giải thưởng</h2>
+      </div>
+
+      <div class="ach-filters">
+        <button class="filter-btn active" data-filter="all">Tất cả</button>
+        <button class="filter-btn" data-filter="research">🔬 Nghiên cứu</button>
+        <button class="filter-btn" data-filter="award">🏆 Giải thưởng</button>
+        <button class="filter-btn" data-filter="leadership">🎯 Lãnh đạo</button>
+        <button class="filter-btn" data-filter="extracurricular">📢 Đoàn Hội</button>
+        <button class="filter-btn" data-filter="volunteer">🤝 Tình nguyện</button>
+      </div>
+
+      <div class="ach-grid" id="ach-grid">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       PROJECTS
+  ══════════════════════════════════════════ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Dự án</div>
+        <h2 class="section-title">Dự án nổi bật</h2>
+      </div>
+
+      <div class="proj-grid" id="proj-grid">
+        <!-- rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       SKILLS
+  ══════════════════════════════════════════ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Kỹ năng</div>
+        <h2 class="section-title">Năng lực chuyên môn</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Công cụ & Phần mềm</div>
+          <div id="skills-technical"></div>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Tài chính & Ngân hàng</div>
+          <div class="skill-chip-wrap" id="skills-finance"></div>
+        </div>
+        <div class="skill-group reveal">
+          <div class="skill-group-title">Ngoại ngữ</div>
+          <div id="skills-lang"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center;">
+        <div class="section-tag" style="justify-content:center;">Liên hệ</div>
+        <h2 class="section-title">Cùng kết nối</h2>
+      </div>
+
+      <div class="contact-box reveal">
+        <p>Tôi luôn sẵn sàng trao đổi về nghiên cứu học thuật, cơ hội thực tập hoặc các dự án hợp tác trong lĩnh vực tài chính.</p>
+
+        <div class="contact-chips" id="contact-chips">
+          <!-- rendered by JS -->
+        </div>
+
+        <a href="#" class="btn-primary" id="email-cta" style="display:inline-flex; margin-bottom:24px;">
+          ✉ Gửi email
+        </a>
+
+        <div class="social-row" id="social-row">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="container">
+      <p id="footer-text"></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

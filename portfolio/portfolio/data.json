@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "last_updated": "2026-06-16",
+    "note": "File dữ liệu trung tâm cho website cá nhân. Chỉnh sửa tại đây để cập nhật toàn bộ nội dung website."
+  },
+
+  "profile": {
+    "full_name": "Nguyễn Hoàng Kiên",
+    "nickname": "Kiên",
+    "title": "Sinh viên Tài chính – Ngân hàng",
+    "institution": "Trường Đại học Ngân hàng TP. Hồ Chí Minh",
+    "program": "Tài chính – Ngân hàng (HQ12-BAF16)",
+    "graduation_year": 2026,
+    "email": "your.email@example.com",
+    "phone": "",
+    "location": "TP. Hồ Chí Minh, Việt Nam",
+    "avatar_url": "/assets/images/avatar.jpg",
+    "bio_short": "Sinh viên xuất sắc ngành Tài chính – Ngân hàng, nghiên cứu sinh về NIM ngân hàng thương mại Việt Nam, đồng thời là nhà sáng lập startup phân phối ghế công thái học.",
+    "bio_long": "Tôi là sinh viên năm cuối ngành Tài chính – Ngân hàng tại Đại học Ngân hàng TP. HCM. Bên cạnh học thuật, tôi tích cực hoạt động trong Ban Thông tin – Kỹ thuật của Liên chi Hội sinh viên và đang xây dựng startup phân phối ghế công thái học tại thị trường Việt Nam.",
+    "social_links": {
+      "linkedin": "https://linkedin.com/in/yourprofile",
+      "github": "",
+      "facebook": "",
+      "zalo": ""
+    }
+  },
+
+  "achievements": [
+    {
+      "id": "ach_001",
+      "type": "research",
+      "category": "Nghiên cứu khoa học",
+      "title": "Nghiên cứu các yếu tố tác động đến Biên lãi ròng (NIM) của các Ngân hàng Thương mại Việt Nam",
+      "subtitle": "Đề tài Nghiên cứu Khoa học Sinh viên (NCKH)",
+      "year": 2025,
+      "status": "completed",
+      "description": "Phân tích các nhân tố vi mô và vĩ mô ảnh hưởng đến Net Interest Margin (NIM) của 20+ ngân hàng thương mại Việt Nam giai đoạn 2015–2023 bằng mô hình dữ liệu bảng (Pooled OLS, FEM, REM, FGLS, System GMM).",
+      "tools": ["Stata MP 17", "Excel", "Panel Data Econometrics"],
+      "tags": ["NIM", "Ngân hàng", "Econometrics", "NCKH"],
+      "highlight": true
+    },
+    {
+      "id": "ach_002",
+      "type": "award",
+      "category": "Hoạt động Đoàn – Hội",
+      "title": "Giải Nhất Cuộc thi Ý tưởng Sáng tạo Sinh viên",
+      "subtitle": "Cấp Liên chi Hội Khoa",
+      "year": 2024,
+      "status": "completed",
+      "description": "Đạt giải Nhất tại cuộc thi ý tưởng sáng tạo do Liên chi Hội sinh viên Khoa tổ chức với dự án ứng dụng công nghệ trong quản lý tài chính cá nhân.",
+      "organization": "Liên chi Hội sinh viên – Đại học Ngân hàng TP. HCM",
+      "tags": ["Đoàn Hội", "Giải thưởng", "Sáng tạo"],
+      "highlight": false
+    },
+    {
+      "id": "ach_003",
+      "type": "award",
+      "category": "Hoạt động Đoàn – Hội",
+      "title": "Bằng khen Sinh viên Tiêu biểu",
+      "subtitle": "Học kỳ I năm học 2024–2025",
+      "year": 2025,
+      "status": "completed",
+      "description": "Được tặng bằng khen Sinh viên Tiêu biểu nhờ thành tích học tập xuất sắc và đóng góp tích cực cho phong trào sinh viên.",
+      "organization": "Trường Đại học Ngân hàng TP. Hồ Chí Minh",
+      "tags": ["Học thuật", "Sinh viên tiêu biểu"],
+      "highlight": true
+    },
+    {
+      "id": "ach_004",
+      "type": "leadership",
+      "category": "Lãnh đạo dự án",
+      "title": "Nhóm trưởng – Hackathon Hậu cần Nhân đạo Quốc tế",
+      "subtitle": "International Humanitarian Logistics Hackathon",
+      "year": 2024,
+      "status": "completed",
+      "description": "Dẫn dắt nhóm 5 thành viên tham gia hackathon quốc tế về hậu cần nhân đạo, phát triển giải pháp tối ưu hóa chuỗi cung ứng trong tình huống thảm họa.",
+      "role": "Nhóm trưởng / Team Leader",
+      "tags": ["Lãnh đạo", "Hackathon", "Quốc tế", "Logistics"],
+      "highlight": true
+    },
+    {
+      "id": "ach_005",
+      "type": "extracurricular",
+      "category": "Hoạt động Đoàn – Hội",
+      "title": "Thành viên Ban Thông tin – Kỹ thuật",
+      "subtitle": "Liên chi Hội sinh viên Khoa",
+      "year": 2024,
+      "status": "ongoing",
+      "description": "Phụ trách truyền thông và kỹ thuật cho các hoạt động của Liên chi Hội, quản lý nội dung mạng xã hội và hỗ trợ tổ chức sự kiện.",
+      "organization": "Liên chi Hội sinh viên – Đại học Ngân hàng TP. HCM",
+      "tags": ["Đoàn Hội", "Truyền thông", "Kỹ thuật"],
+      "highlight": false
+    },
+    {
+      "id": "ach_006",
+      "type": "volunteer",
+      "category": "Tình nguyện",
+      "title": "Tình nguyện viên – Chương trình Hỗ trợ Cộng đồng",
+      "subtitle": "",
+      "year": 2023,
+      "status": "completed",
+      "description": "Tham gia các hoạt động tình nguyện hỗ trợ cộng đồng, góp phần xây dựng ý thức trách nhiệm xã hội.",
+      "tags": ["Tình nguyện", "Cộng đồng"],
+      "highlight": false
+    }
+  ],
+
+  "projects": [
+    {
+      "id": "proj_001",
+      "name": "Startup Phân phối Ghế Công thái học",
+      "type": "entrepreneurship",
+      "status": "active",
+      "started": "2025",
+      "description": "Xây dựng mô hình kinh doanh nhập khẩu và phân phối ghế công thái học phân khúc entry-level tại thị trường Việt Nam, áp dụng khung 3M (Mượn – Mướn – Mua) để tối ưu chi phí khởi nghiệp.",
+      "tags": ["Startup", "Nhập khẩu", "Bán lẻ", "3M Framework"],
+      "highlight": true
+    },
+    {
+      "id": "proj_002",
+      "name": "Phân tích Tài chính UOB Group",
+      "type": "academic",
+      "status": "completed",
+      "started": "2025",
+      "description": "Báo cáo phân tích tài chính toàn diện UOB Group: tỷ số tài chính, phân tích DuPont, phân tích ESG theo chuẩn báo cáo tiếng Việt.",
+      "tags": ["Tài chính", "Ngân hàng quốc tế", "DuPont", "ESG"],
+      "highlight": false
+    }
+  ],
+
+  "skills": {
+    "technical": [
+      { "name": "Stata MP 17", "level": "advanced", "category": "Phân tích dữ liệu" },
+      { "name": "Microsoft Excel", "level": "advanced", "category": "Phân tích dữ liệu" },
+      { "name": "Microsoft Word", "level": "advanced", "category": "Văn phòng" },
+      { "name": "PowerPoint", "level": "intermediate", "category": "Văn phòng" },
+      { "name": "Panel Data Econometrics", "level": "advanced", "category": "Kinh tế lượng" }
+    ],
+    "finance": [
+      "Phân tích báo cáo tài chính",
+      "Mô hình định giá tài sản",
+      "Phân tích DuPont",
+      "Tín dụng ngân hàng",
+      "ESG & Bền vững",
+      "Digital Marketing tài chính"
+    ],
+    "languages": [
+      { "name": "Tiếng Việt", "level": "native" },
+      { "name": "Tiếng Anh", "level": "intermediate" }
+    ]
+  },
+
+  "family_notes": {
+    "_note": "Thông tin cá nhân – chỉ hiển thị ở trang private hoặc ẩn khỏi public. Có thể bật/tắt bằng flag 'visible'.",
+    "members": [
+      {
+        "id": "fam_001",
+        "relation": "Cha",
+        "nickname": "",
+        "occupation": "",
+        "birthday": "",
+        "note": "",
+        "visible": false
+      },
+      {
+        "id": "fam_002",
+        "relation": "Mẹ",
+        "nickname": "",
+        "occupation": "",
+        "birthday": "",
+        "note": "",
+        "visible": false
+      },
+      {
+        "id": "fam_003",
+        "relation": "Em trai",
+        "nickname": "",
+        "age_gap": "",
+        "note": "",
+        "visible": false
+      },
+      {
+        "id": "fam_004",
+        "relation": "Người yêu",
+        "nickname": "",
+        "birthday": "",
+        "anniversary": "",
+        "note": "",
+        "visible": false
+      }
+    ],
+    "important_dates": [
+      { "label": "Sinh nhật Cha", "date": "MM-DD", "recurring": true },
+      { "label": "Sinh nhật Mẹ", "date": "MM-DD", "recurring": true },
+      { "label": "Ngày kỷ niệm", "date": "MM-DD", "recurring": true }
+    ]
+  },
+
+  "education": [
+    {
+      "institution": "Trường Đại học Ngân hàng TP. Hồ Chí Minh",
+      "degree": "Cử nhân Tài chính – Ngân hàng",
+      "program_code": "HQ12-BAF16",
+      "start_year": 2022,
+      "end_year": 2026,
+      "status": "in_progress",
+      "gpa": null,
+      "highlight_courses": [
+        "Quản trị Ngân hàng thương mại",
+        "Tài chính doanh nghiệp",
+        "Kinh tế lượng tài chính",
+        "Digital Marketing"
+      ]
+    }
+  ],
+
+  "contact": {
+    "email_public": "your.email@example.com",
+    "preferred_contact": "email",
+    "response_time": "trong vòng 24 giờ",
+    "available_for": [
+      "Cộng tác nghiên cứu",
+      "Trao đổi học thuật",
+      "Kết nối kinh doanh",
+      "Tư vấn tài chính sinh viên"
+    ]
+  }
+}
